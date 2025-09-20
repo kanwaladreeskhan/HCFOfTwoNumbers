@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\bin\Debug\HCFOfTwoNumbers.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\bin\Debug\HCFOfTwoNumbers.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\bin\Debug\HCFOfTwoNumbers.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\obj\Debug\HCFOfTwoNumbers.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\obj\Debug\HCFOfTwoNumbers.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\obj\Debug\HCFOfTwoNumbers.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\HCFOfTwoNumbers\HCFOfTwoNumbers\obj\Debug\HCFOfTwoNumbers.pdb
